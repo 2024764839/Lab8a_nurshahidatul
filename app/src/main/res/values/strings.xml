@@ -1,0 +1,8 @@
+<resources>
+    <string name="app_name">Lab8a_nurshahidatul</string>
+    <string name="title_activity_maps">MapsActivity</string>
+
+    <string name="search">Search</string>
+    <string name="search_location">Search Location Here</string>
+    <string name="open_map">OPEN MAP</string>
+</resources>
